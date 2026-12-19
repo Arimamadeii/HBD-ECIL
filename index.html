@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17152c">
+<title>A Little Wish for You</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+:root{--night:#17152c;--plum:#302543;--lav:#c8b9e6;--gold:#e8d3a1;--cream:#fff8ee;--muted:#d8cfe4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--night);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 20% 20%,#62517a55,transparent 35%),radial-gradient(circle at 85% 70%,#a18ac433,transparent 30%);z-index:-2}
+.stars,.stars:before,.stars:after{position:fixed;inset:0;content:"";pointer-events:none;background-image:radial-gradient(1px 1px at 20px 30px,#fff 98%,transparent),radial-gradient(1px 1px at 90px 140px,#e8d3a1 98%,transparent),radial-gradient(1.5px 1.5px at 180px 80px,#fff 98%,transparent);background-size:230px 190px;opacity:.45;animation:twinkle 5s ease-in-out infinite alternate;z-index:-1}
+.stars:before{transform:translate(80px,40px);opacity:.3}.stars:after{transform:translate(30px,100px);opacity:.2}
+@keyframes twinkle{to{opacity:.8}}@keyframes float{50%{transform:translateY(-9px)}}@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+main{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:28px 18px}
+.screen{width:min(100%,680px);text-align:center;animation:fade .8s ease both}
+.hidden{display:none!important}.eyebrow{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+h1,h2,.serif{font-family:'Cormorant Garamond',serif;font-weight:500}
+h1{font-size:clamp(3rem,12vw,5.8rem);line-height:.92;margin:18px 0;color:#fff7e9}
+h2{font-size:clamp(2.2rem,8vw,3.8rem);line-height:1;margin:14px 0}
+p{line-height:1.8;color:var(--muted);font-size:.98rem}
+.ornament{font-size:2rem;color:var(--gold);margin:12px 0;animation:float 4s ease-in-out infinite}
+.btn{border:1px solid #e8d3a188;color:var(--cream);background:#ffffff0b;border-radius:999px;padding:14px 24px;font:500 .88rem 'DM Sans';letter-spacing:.04em;cursor:pointer;transition:.25s;margin:8px}
+.btn.primary{background:linear-gradient(120deg,#e8d3a1,#c5a9d7);color:#211b32;border:0;font-weight:600}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px #0004}
+.panel{background:linear-gradient(145deg,#ffffff12,#ffffff06);border:1px solid #ffffff22;border-radius:26px;padding:clamp(22px,6vw,42px);box-shadow:0 20px 80px #0004;backdrop-filter:blur(12px)}
+.progress{height:2px;background:#ffffff20;width:min(260px,70%);margin:0 auto 30px;border-radius:5px;overflow:hidden}.progress span{display:block;height:100%;background:var(--gold);width:0;transition:width .5s}
+input{width:100%;max-width:380px;background:#ffffff0b;border:1px solid #ffffff35;border-radius:14px;padding:14px;color:white;font:inherit;text-align:center;margin:12px 0;outline:none}
+.choices{display:flex;flex-direction:column;gap:10px;margin:22px auto;max-width:420px}.choice{padding:14px;border:1px solid #ffffff30;border-radius:14px;background:#ffffff08;color:var(--cream);cursor:pointer;font:inherit}.choice:hover{background:#ffffff18;border-color:var(--gold)}
+.photo{width:min(100%,420px);aspect-ratio:4/3;margin:22px auto;border-radius:22px;border:1px solid #e8d3a177;overflow:hidden;background:linear-gradient(135deg,#473858,#201d36);display:flex;align-items:center;justify-content:center;color:#e8d3a1;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover}.photo .placeholder{padding:24px;font-family:'Cormorant Garamond';font-size:1.5rem}
+.final{background:linear-gradient(145deg,#fffaf0,#e9d9ed);color:#34263e;border-radius:28px;padding:28px 24px;box-shadow:0 20px 80px #0005}.final p{color:#57475f}.final h2{color:#49334e}
+.signature{font-family:'Cormorant Garamond';font-style:italic;font-size:1.6rem;color:#8b668d;margin-top:24px}
+footer{padding:18px;text-align:center;color:#8f829e;font-size:.7rem;letter-spacing:.12em}
+#musicBtn{position:fixed;right:14px;top:14px;border:1px solid #ffffff33;background:#241f37;color:#fff;border-radius:999px;padding:10px 13px;font-size:.75rem;z-index:5;cursor:pointer}
+@media(min-width:700px){main{padding:48px}.panel{padding:48px}}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<button id="musicBtn" aria-label="Putar atau jeda musik">♫ Musik: mati</button>
+<audio id="bgMusic" loop preload="none"><source src="assets/music.mp3" type="audio/mpeg"></audio>
+<main>
+<section class="screen" id="s0">
+  <div class="eyebrow">A private little universe</div><div class="ornament">✧</div>
+  <h1>Something<br><i>magical</i> awaits.</h1>
+  <p>Ada sebuah cerita kecil yang ingin disampaikan kepadamu.<br>Luangkan beberapa menit, ya.</p>
+  <button class="btn primary" onclick="go(1)">Mulai perjalanan ✦</button>
+  <p style="font-size:.75rem;margin-top:24px">Gunakan tombol musik di sudut layar jika ingin ditemani lagu.</p>
+</section>
+
+<section class="screen hidden" id="s1">
+ <div class="progress"><span style="width:20%"></span></div><div class="eyebrow">Chapter I · A little question</div>
+ <div class="panel"><div class="ornament">☾</div><h2>Hai, kamu.</h2>
+ <p>Sebelum membuka pesan ini, jawab satu pertanyaan kecil.<br>Bagaimana harimu sejauh ini?</p>
+ <div class="choices">
+  <button class="choice" onclick="answer('Hari yang menyenangkan')">Hari yang menyenangkan ✨</button>
+  <button class="choice" onclick="answer('Hari yang biasa saja')">Biasa saja, seperti hari lainnya</button>
+  <button class="choice" onclick="answer('Hari yang melelahkan')">Sedikit melelahkan, sejujurnya</button>
+ </div></div>
+</section>
+
+<section class="screen hidden" id="s2">
+ <div class="progress"><span style="width:40%"></span></div><div class="eyebrow">Chapter II · A small reminder</div>
+ <div class="panel"><div class="ornament">✧</div><h2 id="responseTitle">Untukmu,</h2>
+ <p id="responseText">Apa pun jawabanmu tadi, semoga kamu tidak lupa bahwa kamu layak mendapatkan hal-hal baik. Bahkan pada hari yang terasa biasa saja.</p>
+ <p>Ada satu hari dalam setahun yang pantas dirayakan lebih lama dari biasanya. Dan hari itu adalah hari ini.</p>
+ <button class="btn primary" onclick="go(3)">Lanjutkan ceritanya</button></div>
+</section>
+
+<section class="screen hidden" id="s3">
+ <div class="progress"><span style="width:60%"></span></div><div class="eyebrow">Chapter III · The memory garden</div>
+ <div class="panel"><div class="ornament">❀</div><h2>Some moments stay.</h2>
+ <p>Ada kenangan yang sederhana, tetapi selalu punya tempat istimewa. Berikut satu ruang kecil untuk menyimpan potongan cerita kalian.</p>
+ <div class="photo"><img src="assets/photo-1.jpg" alt="Foto kenangan kalian" onerror="this.remove();this.parentElement.innerHTML='<div class=&quot;placeholder&quot;>Letakkan foto kalian di sini<br><small style=&quot;font: .7rem DM Sans&quot;>assets/photo-1.jpg</small></div>'"></div>
+ <button class="btn primary" onclick="go(4)">Ada satu pesan lagi</button></div>
+</section>
+
+<section class="screen hidden" id="s4">
+ <div class="progress"><span style="width:80%"></span></div><div class="eyebrow">Chapter IV · Before the last page</div>
+ <div class="panel"><div class="ornament">☆</div><h2>Satu hal yang ingin kutanyakan...</h2>
+ <p>Jika kamu bisa menyimpan satu harapan untuk tahun barumu, apa yang paling ingin kamu wujudkan?</p>
+ <input id="wish" maxlength="100" placeholder="Tulis harapanmu di sini...">
+ <p style="font-size:.78rem">Harapanmu tidak perlu sempurna. Cukup jujur.</p>
+ <button class="btn primary" onclick="showFinal()">Buka halaman terakhir ✦</button></div>
+</section>
+
+<section class="screen hidden" id="s5">
+ <div class="eyebrow">The final chapter · Made with love</div>
+ <div class="final">
+  <div class="ornament">♡</div><div class="eyebrow" style="color:#92739a">Today is all about you</div>
+  <h2>Selamat Ulang Tahun.</h2>
+  <div class="photo" style="background:linear-gradient(135deg,#e7d5e8,#f9e9d7);border-color:#c8a9c9">
+   <img src="assets/photo-2.jpg" alt="Foto kalian berdua" onerror="this.remove();this.parentElement.innerHTML='<div class=&quot;placeholder&quot; style=&quot;color:#785d80&quot;>Satu foto lagi untuk halaman terakhir<br><small style=&quot;font: .7rem DM Sans&quot;>assets/photo-2.jpg</small></div>'">
+  </div>
+  <p>Semoga di usia yang baru, kamu selalu diberi kesehatan, keberanian untuk mengejar hal-hal yang kamu impikan, dan ketenangan saat menghadapi hal-hal yang tidak mudah.</p>
+  <p>Terima kasih sudah menjadi seseorang yang begitu berarti. Jarak mungkin membuat kita tidak selalu bisa merayakan hari ini berdampingan, tetapi bukan berarti aku ingin melewatkannya begitu saja.</p>
+  <p id="wishEcho" style="font-style:italic"></p>
+  <p>Ada satu hal yang sengaja kusimpan sampai halaman terakhir: semua ini disiapkan oleh seseorang yang menyayangimu, yang berharap bisa merayakan lebih banyak hari istimewa bersamamu.</p>
+  <div class="signature">Dari aku, yang selalu memilih kamu.</div>
+  <p style="font-size:.75rem;margin-top:20px">— [GANTI DENGAN NAMA / PANGGILANMU] —</p>
+ </div>
+ <button class="btn" onclick="replay()">Baca lagi dari awal</button>
+</section>
+</main>
+<footer>MADE FOR ONE PERSON, WITH A LITTLE MAGIC</footer>
+<script>
+const music=document.getElementById('bgMusic'), musicBtn=document.getElementById('musicBtn');
+let playing=false;
+musicBtn.addEventListener('click',async()=>{try{if(!playing){await music.play();playing=true;musicBtn.textContent='♫ Musik: menyala'}else{music.pause();playing=false;musicBtn.textContent='♫ Musik: mati'}}catch(e){musicBtn.textContent='♫ Tambahkan assets/music.mp3'}});
+function go(n){document.querySelectorAll('.screen').forEach(x=>x.classList.add('hidden'));document.getElementById('s'+n).classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'})}
+function answer(v){document.getElementById('responseTitle').textContent='Terima kasih sudah bercerita.';document.getElementById('responseText').textContent=v+'. Apa pun yang terjadi hari ini, semoga kamu tetap menemukan alasan kecil untuk tersenyum.';go(2)}
+function showFinal(){const w=document.getElementById('wish').value.trim();document.getElementById('wishEcho').textContent=w?'Aku berharap kamu bisa mewujudkan: “'+w+'”.':'Semoga semua harapan baik yang belum sempat kamu ucapkan menemukan jalannya.';go(5)}
+function replay(){document.getElementById('wish').value='';go(0)}
+</script>
+</body></html>
