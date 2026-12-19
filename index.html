@@ -13,7 +13,19 @@ body:before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradi
 .star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff7df;opacity:.5;animation:blink 3s infinite alternate}
 @keyframes blink{to{opacity:1;transform:scale(1.8)}}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @keyframes drift{50%{transform:translateY(-9px)}}@keyframes glow{50%{text-shadow:0 0 22px #e8d3a188}}
-main{min-height:100svh}.page{min-height:100svh;display:none;align-items:center;justify-content:center;padding:42px 20px 34px;position:relative}.page.active{display:flex;animation:rise .9s ease both}.inner{width:min(100%,760px);margin:auto;text-align:center}.kicker{font-size:.66rem;letter-spacing:.23em;text-transform:uppercase;color:var(--gold)}h1,h2,.serif{font-family:'Cormorant Garamond',serif;font-weight:500}h1{font-size:clamp(3.4rem,13vw,7rem);line-height:.86;margin:24px 0 18px}h2{font-size:clamp(2.4rem,9vw,4.8rem);line-height:.95;margin:16px 0 22px}p{font-size:clamp(.94rem,3.6vw,1.08rem);line-height:1.95;color:var(--muted);max-width:620px;margin:14px auto}.gold{color:var(--gold)}.date{font-family:'Cormorant Garamond';font-size:clamp(1.3rem,5vw,2rem);letter-spacing:.1em;color:var(--gold);margin:22px 0}.orn{font-size:2rem;color:var(--gold);animation:drift 5s ease-in-out infinite}.btn{border:1px solid #e8d3a188;border-radius:999px;background:#ffffff0a;color:var(--ink);padding:15px 25px;font:500 .83rem 'DM Sans';letter-spacing:.09em;text-transform:uppercase;cursor:pointer;margin-top:24px;transition:.3s}.btn.primary{background:linear-gradient(115deg,#e8d3a1,#d0b2df);color:#241c32;border:0;font-weight:600}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 35px #0005}.sub{font-size:.78rem;color:#a99bb8;letter-spacing:.04em}.frame{position:relative;width:min(100%,570px);margin:28px auto 18px;border:1px solid #e8d3a155;padding:8px;border-radius:18px;background:#ffffff08;box-shadow:0 20px 60px #0005}.frame img{display:block;width:100%;max-height:68svh;object-fit:contain;border-radius:11px;background:#0c0b15;transition:opacity .7s ease}.frame img.changing{opacity:.15}.frame.wide img{aspect-ratio:4/3;object-fit:cover}.counter{font-size:.72rem;letter-spacing:.2em;color:#bba9cb}.caption{font-family:'Cormorant Garamond';font-size:1.35rem;color:#f2e4d6;margin:10px auto}.divider{width:65px;height:1px;background:var(--gold);margin:28px auto;opacity:.7}.storycopy{font-family:'Cormorant Garamond';font-size:clamp(1.35rem,5vw,2rem);line-height:1.55;color:#fff2e6;max-width:650px;margin:22px auto}.film{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:26px auto;max-width:650px}.film img{width:100%;height:190px;object-fit:cover;border-radius:9px;filter:saturate(.83);border:1px solid #ffffff22}.film img:nth-child(3n){transform:translateY(9px)}.videoWrap{display:grid;gap:18px;margin:28px auto}.videoWrap video{width:100%;max-height:65svh;background:#090811;border-radius:14px;border:1px solid #e8d3a155}.finalcard{background:linear-gradient(145deg,#fff8ee,#e7d9ed);color:#392b43;border-radius:24px;padding:clamp(25px,7vw,55px) 22px;box-shadow:0 25px 90px #0007}.finalcard p{color:#59475f}.finalcard h2{color:#48334f}.signature{font-family:'Cormorant Garamond';font-size:clamp(1.65rem,6vw,2.5rem);font-style:italic;color:#85648d;line-height:1.15;margin:24px 0 8px}.smallnote{font-size:.72rem;color:#9e91ac;margin-top:26px}#progress{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,#d6a9c7,#e8d3a1);width:0;z-index:10;transition:width .5s}#soundState{position:fixed;left:-9999px}footer{position:fixed;bottom:9px;left:0;right:0;text-align:center;font-size:.58rem;letter-spacing:.18em;color:#81758f;pointer-events:none}
+main{min-height:100svh}.page{min-height:100svh;display:none;align-items:center;justify-content:center;padding:42px 20px 34px;position:relative}.page.active{display:flex;animation:rise .9s ease both}.inner{width:min(100%,760px);margin:auto;text-align:center}.kicker{font-size:.66rem;letter-spacing:.23em;text-transform:uppercase;color:var(--gold)}h1,h2,.serif{font-family:'Cormorant Garamond',serif;font-weight:500}h1{font-size:clamp(3.4rem,13vw,7rem);line-height:.86;margin:24px 0 18px}h2{font-size:clamp(2.4rem,9vw,4.8rem);line-height:.95;margin:16px 0 22px}p{font-size:clamp(.94rem,3.6vw,1.08rem);line-height:1.95;color:var(--muted);max-width:620px;margin:14px auto}.gold{color:var(--gold)}.date{font-family:'Cormorant Garamond';font-size:clamp(1.3rem,5vw,2rem);letter-spacing:.1em;color:var(--gold);margin:22px 0}.orn{font-size:2rem;color:var(--gold);animation:drift 5s ease-in-out infinite}.btn{border:1px solid #e8d3a188;border-radius:999px;background:#ffffff0a;color:var(--ink);padding:15px 25px;font:500 .83rem 'DM Sans';letter-spacing:.09em;text-transform:uppercase;cursor:pointer;margin-top:24px;transition:.3s}.btn.primary{background:linear-gradient(115deg,#e8d3a1,#d0b2df);color:#241c32;border:0;font-weight:600}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 35px #0005}.sub{font-size:.78rem;color:#a99bb8;letter-spacing:.04em}.frame{position:relative;width:min(100%,570px);margin:28px auto 18px;border:1px solid #e8d3a155;padding:8px;border-radius:18px;background:#ffffff08;box-shadow:0 20px 60px #0005}.frame img{display:block;width:100%;max-height:68svh;object-fit:contain;border-radius:11px;background:#0c0b15;transition:opacity .7s ease}.frame img.changing{opacity:.15}.frame.wide img{aspect-ratio:4/3;object-fit:cover}.counter{font-size:.72rem;letter-spacing:.2em;color:#bba9cb}.caption{font-family:'Cormorant Garamond';font-size:1.35rem;color:#f2e4d6;margin:10px auto}.divider{width:65px;height:1px;background:var(--gold);margin:28px auto;opacity:.7}.storycopy{font-family:'Cormorant Garamond';font-size:clamp(1.35rem,5vw,2rem);line-height:1.55;color:#fff2e6;max-width:650px;margin:22px auto}.film{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:26px auto;max-width:650px}.film img{width:100%;height:190px;object-fit:cover;border-radius:9px;filter:saturate(.83);border:1px solid #ffffff22}.film img:nth-child(3n){transform:translateY(9px)}
+.memory-player{max-width:650px;margin:26px auto 18px}
+.memory-stage{position:relative;min-height:260px;display:flex;align-items:center;justify-content:center;padding:9px;border:1px solid #e8d3a155;border-radius:18px;background:#ffffff08;box-shadow:0 20px 60px #0005;overflow:hidden}
+.memory-stage img,.memory-stage video{display:block;width:100%;max-height:66svh;object-fit:contain;border-radius:11px;background:#090811}
+.memory-stage video{outline:none}
+.memory-meta{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:12px 2px;color:#cbb5df;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}
+.memory-controls{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.memory-controls .btn{margin-top:5px;padding:12px 19px}
+.memory-dots{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:15px auto}
+.memory-dot{width:6px;height:6px;border-radius:50%;background:#786889;border:0;padding:0}
+.memory-dot.active{background:#e8d3a1;transform:scale(1.45)}
+.memory-hint{font-size:.75rem;color:#a99bb8;margin:10px auto}
+.videoWrap{display:grid;gap:18px;margin:28px auto}.videoWrap video{width:100%;max-height:65svh;background:#090811;border-radius:14px;border:1px solid #e8d3a155}.finalcard{background:linear-gradient(145deg,#fff8ee,#e7d9ed);color:#392b43;border-radius:24px;padding:clamp(25px,7vw,55px) 22px;box-shadow:0 25px 90px #0007}.finalcard p{color:#59475f}.finalcard h2{color:#48334f}.signature{font-family:'Cormorant Garamond';font-size:clamp(1.65rem,6vw,2.5rem);font-style:italic;color:#85648d;line-height:1.15;margin:24px 0 8px}.smallnote{font-size:.72rem;color:#9e91ac;margin-top:26px}#progress{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,#d6a9c7,#e8d3a1);width:0;z-index:10;transition:width .5s}#soundState{position:fixed;left:-9999px}footer{position:fixed;bottom:9px;left:0;right:0;text-align:center;font-size:.58rem;letter-spacing:.18em;color:#81758f;pointer-events:none}
 @media(min-width:700px){.page{padding:65px 30px}.film{grid-template-columns:repeat(3,1fr)}.film img{height:220px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -65,7 +77,17 @@ main{min-height:100svh}.page{min-height:100svh;display:none;align-items:center;j
 <div class="kicker">Chapter IV · We are still growing</div>
 <h2>Lihatlah, kita masih di sini.</h2>
 <p>Kita berubah. Kita bertumbuh. Kita mungkin belum menjadi pasangan yang sempurna, tetapi aku berharap kita tidak pernah berhenti menjadi dua orang yang mau belajar satu sama lain.</p>
-<div class="film" id="filmstrip"></div>
+<div class="memory-player">
+  <div class="memory-stage" id="memoryStage"><div class="sub">Kenangan sedang disiapkan…</div></div>
+  <div class="memory-meta"><span id="memoryType">MEMORY</span><span id="memoryCounter">01 / 22</span></div>
+  <div class="memory-dots" id="memoryDots"></div>
+  <div class="memory-controls">
+    <button class="btn" onclick="memoryPrev()">← Sebelumnya</button>
+    <button class="btn primary" id="memoryPlay" onclick="toggleMemorySlideshow()">Jeda slideshow</button>
+    <button class="btn" onclick="memoryNext()">Berikutnya →</button>
+  </div>
+  <div class="memory-hint">Video diputar tanpa suara. Gunakan tombol berikutnya untuk melanjutkan kenangan.</div>
+</div>
 <p class="storycopy">Bagian terbaik dari perjalanan ini bukan hanya tentang berapa lama kita bersama, tetapi tentang semua hal yang sudah kita lewati untuk tetap sampai di sini.</p>
 <button class="btn primary" onclick="go(5)">Hari ini adalah tentang kamu</button>
 </div></section>
@@ -107,11 +129,55 @@ let current=0, started=false, slideIndex=0, slideTimer=null;
 const music=document.getElementById('music');
 function stars(){const s=document.getElementById('starfield');for(let i=0;i<75;i++){const e=document.createElement('i');e.className='star';e.style.left=Math.random()*100+'%';e.style.top=Math.random()*100+'%';e.style.animationDelay=(Math.random()*4)+'s';e.style.opacity=(.15+Math.random()*.6);s.appendChild(e)}}
 function updateProgress(){progress.style.width=((current/(pages.length-1))*100)+'%'}
-function go(n){pages.forEach((p,i)=>p.classList.toggle('active',i===n));current=n;updateProgress();window.scrollTo({top:0,behavior:'smooth'});if(slideTimer){clearInterval(slideTimer);slideTimer=null}if(n===2){showSlide();slideTimer=setInterval(showSlide,3600)}if(n===4)buildFilm();if(n===5)showBirthdayPhoto()}
+function go(n){pages.forEach((p,i)=>p.classList.toggle('active',i===n));current=n;updateProgress();window.scrollTo({top:0,behavior:'smooth'});if(slideTimer){clearInterval(slideTimer);slideTimer=null}if(n!==4)stopMemoryTimer();if(n===2){showSlide();slideTimer=setInterval(showSlide,3600)}if(n===4)buildFilm();if(n===5)showBirthdayPhoto()}
 async function begin(){if(!started){try{await music.play();started=true;document.getElementById('soundState').textContent='Musik diputar'}catch(e){document.getElementById('soundState').textContent='Browser tidak dapat memutar audio. Periksa file musik.'}}go(1)}
 function showSlide(){if(!MEDIA.photos.length)return;const item=MEDIA.photos[slideIndex%MEDIA.photos.length];const img=document.getElementById('slideImage');img.classList.add('changing');setTimeout(()=>{img.src=item.file;img.onload=()=>img.classList.remove('changing')},220);document.getElementById('photoCount').textContent=`MEMORY ${String(slideIndex+1).padStart(2,'0')} / ${MEDIA.photos.length}`;document.getElementById('photoCaption').textContent='A moment worth keeping.';slideIndex=(slideIndex+1)%MEDIA.photos.length}
-function buildFilm(){const el=document.getElementById('filmstrip');if(el.dataset.ready)return;MEDIA.photos.slice(0,9).forEach((p,i)=>{const im=document.createElement('img');im.src=p.file;im.alt='Memory '+(i+1);el.appendChild(im)});MEDIA.videos.slice(0,3).forEach(v=>{const video=document.createElement('video');video.src=v.file;video.controls=true;video.playsInline=true;video.preload='metadata';video.style.gridColumn='1 / -1';el.appendChild(video)});el.dataset.ready='1'}
-function showBirthdayPhoto(){const img=document.getElementById('birthdayPhoto');if(MEDIA.photos.length)img.src=MEDIA.photos[Math.min(1,MEDIA.photos.length-1)].file}
+let memoryItems=[],memoryIndex=0,memoryTimer=null,memoryRunning=true;
+function buildFilm(){
+  if(!memoryItems.length){
+    memoryItems=[
+      ...MEDIA.photos.map(p=>({type:'photo',file:p.file})),
+      ...MEDIA.videos.map(v=>({type:'video',file:v.file}))
+    ];
+  }
+  if(!document.getElementById('memoryStage').dataset.ready){
+    renderMemory(0);
+    document.getElementById('memoryStage').dataset.ready='1';
+    startMemoryTimer();
+  }
+}
+function stopMemoryTimer(){if(memoryTimer){clearInterval(memoryTimer);memoryTimer=null}}
+function startMemoryTimer(){
+  stopMemoryTimer();
+  if(memoryRunning) memoryTimer=setInterval(()=>{if(memoryItems[memoryIndex]?.type==='photo')memoryNext();},5000);
+  const b=document.getElementById('memoryPlay');if(b)b.textContent=memoryRunning?'Jeda slideshow':'Lanjutkan slideshow';
+}
+function toggleMemorySlideshow(){memoryRunning=!memoryRunning;startMemoryTimer()}
+function renderMemory(index){
+  if(!memoryItems.length)return;
+  memoryIndex=(index+memoryItems.length)%memoryItems.length;
+  const item=memoryItems[memoryIndex],stage=document.getElementById('memoryStage');
+  stage.innerHTML='';
+  let media;
+  if(item.type==='photo'){
+    media=document.createElement('img');media.src=item.file;media.alt='Kenangan Emoy dan Ecil';
+  }else{
+    media=document.createElement('video');media.src=item.file;media.controls=true;media.muted=true;media.defaultMuted=true;media.playsInline=true;media.preload='metadata';
+    media.setAttribute('muted','');media.setAttribute('playsinline','');
+    media.addEventListener('play',()=>{stopMemoryTimer();memoryRunning=false;const b=document.getElementById('memoryPlay');if(b)b.textContent='Lanjutkan slideshow'});
+    media.addEventListener('ended',()=>{memoryNext()});
+    media.addEventListener('pause',()=>{if(memoryRunning)startMemoryTimer()});
+  }
+  stage.appendChild(media);
+  document.getElementById('memoryType').textContent=item.type==='photo'?'PHOTO MEMORY':'VIDEO MEMORY · MUTED';
+  document.getElementById('memoryCounter').textContent=String(memoryIndex+1).padStart(2,'0')+' / '+String(memoryItems.length).padStart(2,'0');
+  const dots=document.getElementById('memoryDots');dots.innerHTML='';
+  memoryItems.forEach((m,i)=>{const d=document.createElement('button');d.className='memory-dot'+(i===memoryIndex?' active':'');d.setAttribute('aria-label','Buka kenangan '+(i+1));d.onclick=()=>renderMemory(i);dots.appendChild(d)});
+  startMemoryTimer();
+}
+function memoryNext(){renderMemory(memoryIndex+1)}
+function memoryPrev(){renderMemory(memoryIndex-1)}
+function showBirthdayPhoto(){const img=document.getElementById('birthdayPhoto');const chosen=MEDIA.photos.find(p=>p.file.endsWith('/memory-12.jpg'));if(chosen)img.src=chosen.file;else if(MEDIA.photos.length)img.src=MEDIA.photos[0].file}
 stars();updateProgress();
 </script>
 </body></html>
